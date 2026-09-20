@@ -2,5 +2,5 @@
 
 ## 강의 목록
 
--[week 1](computer-science/week-1)
--[week 2](computer-science/week-2)
+* [week 1](computer-science/week-1)
+* [week 2](computer-science/week-2)
