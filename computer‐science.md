@@ -4,3 +4,5 @@
 
 - [week 1](1week_computer_science)
 - [week 2](2week_computer_science)
+- [week 3](3week_computer_science)
+
