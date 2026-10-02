@@ -115,6 +115,39 @@ PCU, 메모리, 파일, 입출력장치
 -브라우저 창 여러 개에 CPU시간을 어떻게 나눌까?  
 ->브라우저 창을 여러 개 실행하면 운영체제(OS)가 CPU시간을 여러 작업에 짧게 나누어 번갈아 할당함.
 
+## 1-3. 프로세스와 멀티태스킹 -심화학습
+
+(1)프로세스와 스레드  
+-프로그램 파일->프로세스(코드, 데이터, 자원)->여러 스레드(실행 흐름)
+
+(2)상태 전이와 큐  
+
+<img width="286" height="157" alt="1-3상태전이" src="https://github.com/user-attachments/assets/173c3d59-5cc5-4eb3-bffd-9786d157bbad" />
+
+(3)선점과 문맥 교환  
+
+<img width="277" height="64" alt="1-3문맥교환" src="https://github.com/user-attachments/assets/8fa79a47-58b9-4467-8433-5cffbcd9cb49" />
+
+-상태 저장->다른 작업 실행->상태 복원  
+-문맥 교환에도 비용이 든다
+
+(4)동시성과 병렬성  
+
+<img width="273" height="124" alt="1-3동시성" src="https://github.com/user-attachments/assets/bbb5590e-d020-4529-b314-9e02fa9aa0fa" />
+
+-코어가 많아도 자동으로 빨라지지는 않음
+
+(5)공유 자원과 동기화  
+
+<img width="278" height="135" alt="1-3공유자원" src="https://github.com/user-attachments/assets/09108a0c-715d-4fb9-b416-389f50573ede" />
+
+(6)멀티태스킹  
+-멀티태스킹은 상태관리, CPU배분, 대기와 문맥 교환의 결과이다.
+
+(7)질문  
+-브라우저 작업의 CPU시간은 어떻게 나눌까?  
+->브라우저의 여러 프로세스가 동시에 실행되면, 운영체제가 각 프로세스에 CPU시간을 짧게 나누어 번갈아 할당.
+
 ## 1-4. 운영체제의 메모리 관리
 
 (1)프로세스별 공간  
