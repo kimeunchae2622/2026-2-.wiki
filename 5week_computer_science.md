@@ -42,7 +42,7 @@
 (5)확인 질문  
 -학교 가는 절차를 다섯 조건으로 평가해 보세요.  
 ->등교 절차: 집 출발->차로 이동->학교 도착->교실 도착->수업 준비/ 명확성- 출발 시간과 이동 경로가 명확한가?(출발 시간과 이동경로를 미리 정한다.), 유한성-수업 전까지 모든 절차를 끝낼 수 있는가?(교통상황을 고려해 여유 있게 출발한다.), 정확성-정해진 강의실에 제시간에 도착하는가?(시간표와 강의실 위치를 미리 확인한다.), 일반성(교통체증이나 날씨가 달라져도 적용할 수 있는가?(실시간 교통상황을 확인하고 출발 시간과 경로를 조정한다.), 효율성-가장 적절한 시간과 비용으로 등교하는가?(이동 시간, 교통비, 혼잡도를 비교해 경로를 선택한다.)  
--1.등교 절차는 출발 시간과 경로를 명확히 정하고, 교통 상황과 예외를 고려해 정확하고 효율적으로 수업에 도착하도록 설계해야한다.
+-등교 절차는 출발 시간과 경로를 명확히 정하고, 교통 상황과 예외를 고려해 정확하고 효율적으로 수업에 도착하도록 설계해야한다.
 
 ## 1-3. 입력 처리 출력으로 문제 보기
 
@@ -133,3 +133,29 @@
 종료
 ```
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2><span>2-1. 순차 구조</span></h2><p><span>(1)순차 구조</span><br><span><img width="193" height="115" alt="2-1순차구조" src="https://github.com/user-attachments/assets/880cc357-51ff-4477-a107-6ed2c07ffaeb" /></span></p><p><span>(2)의존 관계</span><br><span>-입력-&gt;계산-&gt;출력</span><br><span>-순서 변경 시 결과 변경</span></p><p><span>(3)커피 주문 사례</span><br><span>-메뉴 선택-&gt;수량-&gt;금액-&gt;결제-&gt;영수증</span></p><p><span>(4)넓이 계산</span><br><span>-1)가로 입력-&gt;2)세로 입력-&gt;3)넓이=가로*세로-&gt;4)출력</span></p><p><span>(5)확인 질문</span><br><span>-직사각형 넓이 절차를 배열해 보세요.</span><br><span>-&gt;</span></p><pre><code><span>시작
+    가로 길이를 입력받는다.
+    세로 길이를 입력받는다.
+    넓이 = 가로 × 세로
+    넓이를 출력한다.
+종료</span></code></pre><p><strong><span>한 줄 정리:</span></strong></p><blockquote><p><span>가로·세로 입력 → 넓이 계산 → 결과 출력</span></p></blockquote><h2><span>2-2. 선택 구조</span></h2><p><span>(1)참과 거짓</span><br><span>-조건(마름모)이 주어지면 참과 거짓을 구별해서 실행됨.</span></p><p><span>(2)세 가지 선택</span><br><span>-단일 선택(한 가지 경로만 선택)</span><br><span>-양자택일(두 가지 중 하나 선택)</span><br><span>-다중 선택(여러 가지 중 하나 선택)</span></p><p><span>(3)회원 할인</span><br><span>-회원인가?</span><br><span>-&gt;참-&gt;할인</span><br><span>-&gt;거짓-&gt;정상 가격</span></p><p><span>(4)경계값 주의</span><br><span><img width="195" height="125" alt="2-2경계값주의" src="https://github.com/user-attachments/assets/73e3610f-7554-4a7a-a677-260e027cb17d" /></span></p><p><span>(5)확인 질문</span><br><span>-점수별 A, B, C 조건을 작성해 보세요.</span><br><span>-&gt;</span></p>
+등급 | 조건 (점수 범위)
+-- | --
+A | 90점 이상 (90~100점)
+B | 80점 이상 90점 미만 (80~89점)
+C | 80점 미만 (0~79점)
+
+<pre><code><span>시작
+    점수를 입력받는다.
+
+    만약 점수 &gt;= 90이면
+        "A"를 출력한다.
+    그렇지 않고 점수 &gt;= 80이면
+        "B"를 출력한다.
+    그렇지 않으면
+        "C"를 출력한다.
+종료</span></code></pre><h2><span>2-3. 반복 구조</span></h2><p><span>(1)횟수 반복</span><br><span>-정해진 횟수만큼 반복</span><br><span>-ex) 30명의 명단 춘력하기, 1번부터 30번까지 한 번씩 실행</span></p><p><span>(2)조건 반복</span><br><span>-조건이 참인 동안 반복</span><br><span>-ex) 비밀번호 입력(최대 3회 시도)</span></p><p><span>(3)반복문을 구성하는 네 가지 필수 요소</span><br><span>-초기값(반복을 시작하기 전에 처음 값을 설정)</span><br><span>-반복 조건(반복을 계속할지 결정하는 조건)</span><br><span>-실행 내용(반복할 때마다 수행할 작업/명령)</span><br><span>-상태 변화(조건이 언젠가 거짓이 되도록 값을 변화시킴)</span></p><p><span>(4)오류 주의</span><br><span>-무한 반복(조건이 항상 참이면 멈추지 않음)-&gt;프로그램이 멈추거나 시스템이 불안정해질 수 있음</span><br><span>-한 번 덜/더 실행(조건이나 상태 변화가 잘못되면 실행 횟수가 틀려짐)</span></p><p><span>(5)확인 질문</span><br><span>-1부터 10까지 합의 반복 요소를 정해보세요.</span><br><span>-&gt;초기값: 합계=0, 숫자=1/ 반복 조건: 숫자가 10이하일 때까지 반복/ 실행 내용: 합계= 합계+숫자/ 상태 변화: 숫자를 1씩 증가</span></p><h2><span>2-4. 변수와 상태 변화</span></h2><p><span>(1)변수</span><br><span>-이름을 붙인 저장 공간</span></p><p><span>(2)대입</span><br><span>-합계 = 합계 + 가격</span></p><p><span>(3)장바구니 사례</span><br><span><img width="194" height="121" alt="2-4장바구니" src="https://github.com/user-attachments/assets/b9424426-94f4-4579-bb01-12cb21326926" /></span></p><p><span>(4)주의사항</span><br><span>-초기화 필요(계산을 시작하기 전에 변수 값을 0으로 설정해야 정확함)</span><br><span>-변수 이름≠값(변수 이름은 기억 장소의 이름, 값은 그 장소에 저장된 데이터)</span></p><p><span>(5)확인질문</span><br><span>-3000원 상품 두 개에서 합계 변화를 적어보세요.</span><br><span>-&gt;초기 값: 합계=0, 상품 1개 추가-&gt;0+3000=3000원, 상품 2개 추가-&gt; 3000+3000=6000원</span></p><h2><span>2-5. 알고리즘 실행 추적</span></h2><p><span>(1)추적표</span><br><span>-단계(실행순서)</span><br><span>-명령(수행할 작업)</span><br><span>-조건(참/거짓 판단)</span><br><span>-변수 값(변수의 현재 값)</span><br><span>-출력(화면에 출력되는 값)</span></p><p><span>(2)1부터 3까지 합</span><br><span><img width="220" height="113" alt="2-5(3)" src="https://github.com/user-attachments/assets/868f01f8-4d13-4cda-bac1-5d9b209054fd" /></span></p><p><span>(3)시험 입력</span><br><span>-정상값(일반적인 입력, 올바른 결과가 나오는지 확인)</span><br><span>-경계값(경계에 있는 입력, 경계에서 문제가 없는지 확인)</span><br><span>-예외값(잘못된 입력, 예외 처리 또는 안전성 확인)</span></p><p><span>(4)오해 바로잡기</span><br><span>-예시 하나 성공=항상 정확하다(X)</span><br><span>-&gt;알고리즘의 정확성을 확인하려면 다양한 입력값과 예외 상황을 검증해야함.</span></p><p><span>(5)확인 질문</span><br><span>-반복 알고리즘의 변수 변화를 표로 적어보세요.</span><br><span><img width="1379" height="1208" alt="2-5확인질문" src="https://github.com/user-attachments/assets/ca395cba-3865-4e89-83e6-0d23d9fcda13" /></span></p></body></html><!--EndFragment-->
+</body>
+</html>
