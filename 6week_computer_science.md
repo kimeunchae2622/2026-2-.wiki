@@ -240,7 +240,6 @@
 <img width="152" height="104" alt="2-3웹분리" src="https://github.com/user-attachments/assets/e8cf99b1-1614-444e-a655-09c891d66a00" />
 
 (6)조회 후 웹 요청  
--  
 사용자--(DNS조회)->DNS 서버--(IP 주소 응답)->--(웹 요청)->웹 서버<--(웹 응답(페이지 수신))-->사용자
 
 (7)핵심 정리  
