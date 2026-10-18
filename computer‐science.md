@@ -7,3 +7,4 @@
 - [week 3](3week_computer_science)
 - [week 4](4week_computer_science)
 - [week 5](5week_computer_science)
+- [week 6](6week_computer_science)
